@@ -1,0 +1,32 @@
+# Compiled class files and build artifacts
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# IDE and Editor configurations
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
+
+# CodeGuard workspace and repositories
+workspace/
+workspace/repositories/
+
+# Application configuration containing actual database credentials
+application.properties
+src/main/resources/application.properties
+
+# Exported report files
+reports/pdf/*.pdf
+reports/csv/*.csv
+!reports/pdf/.gitkeep
+!reports/csv/.gitkeep
